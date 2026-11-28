@@ -14,5 +14,8 @@ door access.
 - Embedded C
 - Electronics
 
+- ## 🔗 Project Simulation
+https://www.tinkercad.com/things/1paTb6o2yZO-password-based-door-lock-system
+
 ## Project Status
 Documentation in progress.
